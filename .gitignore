@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+config.yaml
+memory.md
+.claude/
+.sessions/
+.pytest_cache/
+__pycache__/
+*.py[cod]
